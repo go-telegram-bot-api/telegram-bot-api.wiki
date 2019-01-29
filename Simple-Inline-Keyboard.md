@@ -49,7 +49,6 @@ func main() {
 		if update.Message != nil {
 			msg := tgbotapi.NewMessage(update.Message.Chat.ID, update.Message.Text)
 
-			msg.ReplyMarkup = tgbotapi.NewRemoveKeyboard(true)
 			switch update.Message.Text {
 			case "open":
 				msg.ReplyMarkup = numericKeyboard
