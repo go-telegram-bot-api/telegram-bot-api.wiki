@@ -40,7 +40,7 @@ func main() {
 	fmt.Print(".")
 	for update := range updates {
 		if update.CallbackQuery != nil{
-			ffmt.Print(update)
+			fmt.Print(update)
 
 			bot.AnswerCallbackQuery(tgbotapi.NewCallback(update.CallbackQuery.ID,update.CallbackQuery.Data))
 
