@@ -37,7 +37,7 @@ func main() {
 
 	updates, err := bot.GetUpdatesChan(u)
 
-	ffmt.Print(".")
+	fmt.Print(".")
 	for update := range updates {
 		if update.CallbackQuery != nil{
 			ffmt.Print(update)
