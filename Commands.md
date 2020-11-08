@@ -40,7 +40,7 @@ func main() {
 				msg.Text = "Hi :)"
 			case "status":
 				msg.Text = "I'm ok."
-			case "withArgument"
+			case "withArgument":
 				msg.Text = "you supplied the following argument: " + update.Message.CommandArguments()
 			default:
 				msg.Text = "I don't know that command"
