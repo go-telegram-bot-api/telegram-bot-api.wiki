@@ -41,7 +41,10 @@ func main() {
 			case "status":
 				msg.Text = "I'm ok."
 			case "withArgument":
-				msg.Text = "you supplied the following argument: " + update.Message.CommandArguments()
+				msg.Text = "You supplied the following argument: " + update.Message.CommandArguments()
+			case "html":
+				msg.ParseMode = "html"
+				msg.Text = "This will be interpreted as HTML, click <a href=\"https://www.example.com\">here</a>"
 			default:
 				msg.Text = "I don't know that command"
 			}
